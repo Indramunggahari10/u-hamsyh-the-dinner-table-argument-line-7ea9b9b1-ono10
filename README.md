@@ -6,4 +6,4 @@
 
 > Anyone who cuts their sandwich diagonally and claims it tastes better is lying to you and to geometry.
 
-`main.ts` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (102 characters, no trailing newline).
+`main.ts` writes exactly that line — 102 characters, no trailing newline — to `$MAKEFUN_OUTPUT_DIR/entry.txt`, then reads it back and verifies it byte-for-byte before exiting.
